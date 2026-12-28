@@ -8,6 +8,7 @@ See the full build guide, BOM, wiring map, and software roadmap in [3-Color Ardu
 
 - `3-Color Arduino Laser Spirograph Project Plan.md` — Full project plan (Markdown translation of the original PDF).
 - `test_blink/test_blink.ino` — Safe upload & serial verification sketch (uses only the onboard LED on pin 13 and USB serial; leaves motor/laser pins untouched).
+- `motor_ramp_test/motor_ramp_test.ino` — DRV8833 dual-motor PWM ramp test (ramps each motor 0% → 30% over 60 s, then 30% → 0% over 60 s, one motor at a time).
 
 ---
 
